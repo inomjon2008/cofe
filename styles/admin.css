@@ -1,0 +1,16 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+@layer base{
+body{@apply bg-[#f5f6f0] text-[#193d32] antialiased text-sm}
+h1,h2{@apply font-semibold tracking-tight}h1{@apply text-3xl}h2{@apply text-xl}
+input:not([type=checkbox]),select{@apply bg-white border border-stone-200 rounded-xl px-3 py-3 block w-full mt-1 text-base}
+button,a{@apply transition hover:opacity-80 disabled:opacity-40}
+label{@apply font-medium block}
+small{@apply text-stone-500 text-xs}
+}
+@layer components{
+.card{@apply bg-white border border-[#e4e8df] rounded-2xl p-5}
+.btn,.light{@apply inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold}
+.btn{@apply bg-[#126445] text-white}.light{@apply bg-[#edf3eb] text-[#175d42]}
+.line{@apply flex items-center justify-between gap-3 flex-wrap}
+}
+@media print{body:has(.report) aside,body:has(.report) main>:not(.report),.report button{display:none!important}}
